@@ -1,0 +1,49 @@
+<!--
+ * @Description: ------------ fileDescription -----------
+ * @Author: snows_l snows_l@163.com
+ * @Date: 2024-08-05 12:45:59
+ * @LastEditors: snows_l snows_l@163.com
+ * @LastEditTime: 2025-11-20 16:41:55
+ * @FilePath: \BLOG\index.html
+-->
+<!DOCTYPE html>
+<html lang="en" class="">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="/comm/icon.webp" />
+    <!-- <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests" /> -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="一个基于前端（vue3+vite+pinia） + 后端（nodejs+exporess） + 数据库（mysql） 全手搓、移动端适配的个人博客" />
+    <meta name="keywords" content="snows_l,snows-l,blog,个人博客,前端,JavaScript,TypeScript,Vue,Vue3,Node,Pinia,Css,Vite,MySql" />
+    <meta name="baidu-site-verification" content="codeva-qagge3PLDl" />
+    <title>snows_l's Blog</title>
+
+    <!-- 引入birds资源 -->
+    <script src="/birds/three.min.js"></script>
+    <script src="/birds/vanta.birds.min.js"></script>
+
+    <!-- 引入本地 需要处理的资源 -->
+    <link rel="stylesheet" type="text/css" href="/comm/main.css" />
+  </head>
+  <body>
+    <!-- 首屏加载动画 -->
+    <div id="Loading">
+      <div class="text">☂ snows_l's Blog</div>
+      <img class="loading-wrap" src="https://raw.gitcode.com/snows_l/blog_assets/raw/master/imgs/common/tran-loading.gif" alt="loading" fit="cover" />
+      <!-- <div class="loader-inner ball-beat">
+        <div></div>
+        <div></div>
+        <div></div>
+      </div> -->
+    </div>
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+
+    <!-- 鼠标拖尾效果 引入本地， 线上宽带太低 -->
+    <!-- <script src="http://api.snows-l.site/assets/cursor-effects.js"></script> -->
+    <script src="/comm/cursor-effects.js"></script>
+    <script src="/comm/main.js"></script>
+
+    <script></script>
+  </body>
+</html>
